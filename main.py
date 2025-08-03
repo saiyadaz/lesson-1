@@ -1,0 +1,7 @@
+print("hello world")
+print("hello abbas")
+print(7)
+print(2+9)
+print(10-9)
+print(9*5)
+print(17/4)
